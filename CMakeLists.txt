@@ -17,6 +17,7 @@ qt_add_executable(MediPriority
     patienthashtable.h patienthashtable.cpp
     patientqueue.h patientqueue.cpp
     actionstack.h actionstack.cpp
+    patientbst.h patientbst.cpp
 )
 
 target_link_libraries(MediPriority
