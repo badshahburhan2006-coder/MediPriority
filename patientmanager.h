@@ -115,7 +115,8 @@ public:
     std::string getLastError() const;
 
     std::vector<std::string> getActivityLog() const;
-
+    void restoreActivityLog(
+        const std::vector<std::string>& activities);
     // DSA visualization
     std::vector<Patient> getHeapData() const;
 

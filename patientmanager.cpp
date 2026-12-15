@@ -803,3 +803,12 @@ void PatientManager::clearAll()
 
     lastError.clear();
 }
+
+// Restore saved activity history
+void PatientManager::restoreActivityLog(
+    const std::vector<std::string>& activities)
+{
+    activityLog = activities;
+
+    addActivity("Saved application data loaded.");
+}
