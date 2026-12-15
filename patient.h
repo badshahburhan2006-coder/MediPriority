@@ -18,9 +18,13 @@ public:
 
     Patient();
 
-    Patient(int id, std::string name, int age,
-            std::string gender, std::string disease,
-            int priority, int arrivalOrder);
+    Patient(int id,
+            std::string name,
+            int age,
+            std::string gender,
+            std::string disease,
+            int priority,
+            int arrivalOrder);
 };
 
 #endif

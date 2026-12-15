@@ -13,6 +13,7 @@ qt_add_executable(MediPriority
     mainwindow.ui
     patient.h patient.cpp
     maxheap.h maxheap.cpp
+    patientlist.h patientlist.cpp
 )
 
 target_link_libraries(MediPriority
