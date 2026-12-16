@@ -52,3 +52,6 @@ Academic demonstration only. Local JSON storage is unencrypted. BST is not self-
 
 ## Version
 1.0.0
+
+## Demo Video
+[Watch MediPriority Application Demo](https://drive.google.com/file/d/1wvJ3DndK13nHCYfpM2h-kxMDaQP9QPr3/view?usp=sharing)
