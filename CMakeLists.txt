@@ -22,6 +22,16 @@ qt_add_executable(MediPriority
     patientmanager.h patientmanager.cpp
     datastorage.h datastorage.cpp
     chartwidget.h chartwidget.cpp
+    thememanager.h thememanager.cpp
+    dashboardpage.h dashboardpage.cpp
+    addpatientpage.h addpatientpage.cpp
+    patientrecordspage.h patientrecordspage.cpp
+    emergencypage.h emergencypage.cpp
+    waitingqueuepage.h waitingqueuepage.cpp
+    dsavisualizerpage.h dsavisualizerpage.cpp
+    analyticspage.h analyticspage.cpp
+    activitylogpage.h activitylogpage.cpp
+    settingspage.h settingspage.cpp
 )
 
 target_link_libraries(MediPriority
