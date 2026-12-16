@@ -21,6 +21,7 @@ qt_add_executable(MediPriority
     patientsorter.h patientsorter.cpp
     patientmanager.h patientmanager.cpp
     datastorage.h datastorage.cpp
+    chartwidget.h chartwidget.cpp
 )
 
 target_link_libraries(MediPriority
